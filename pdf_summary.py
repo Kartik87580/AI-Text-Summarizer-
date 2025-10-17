@@ -8,7 +8,7 @@ from langchain.chains import LLMChain
 from PyPDF2 import PdfReader
 
 
-os.environ["GOOGLE_API_KEY"] = "AIzaSyAB4EY7Pz6-ZP_ru6VaESYnBL2pq6QGn1k" 
+os.environ["GOOGLE_API_KEY"] = "YOUR_API_KEY" # write you gemini api key  
 
 
 # --- Streamlit Page Config ---
@@ -91,3 +91,4 @@ if st.button("✨ Summarize File"):
                     )
             except Exception as e:
                 st.error(f"An error occurred: {str(e)}")
+
