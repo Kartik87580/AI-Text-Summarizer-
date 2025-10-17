@@ -1,0 +1,9 @@
+google-genai 
+python-dotenv
+langchain
+langchain-google-genai
+google-generativeai
+streamlit
+PyPDF2
+
+
